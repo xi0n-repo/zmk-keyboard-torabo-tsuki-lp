@@ -157,19 +157,6 @@
     };
 };
 
-&{/keymap/layer_0} {
+&{/keymap/default_layer} {
     sensor-bindings = <&hires_dial_scroll 1 1>;
-};
-
-&{/keymap/layer_1} {
-    sensor-bindings = <&hires_dial_scroll 10 1>;
-};
-
-&{/keymap/layer_2} {
-    sensor-bindings = <&hires_dial_encoder C_VOL_UP C_VOL_DN>;
-};
-
-&{/keymap/layer_3} {
-    /* Quarter-speed Radial Controller motion: output/input = 1/4. */
-    sensor-bindings = <&hires_dial_radial_controller 4 1>;
 };
