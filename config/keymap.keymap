@@ -3,7 +3,9 @@
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/outputs.h>
 #include <dt-bindings/zmk/pointing.h>
+#if defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
 #include <behaviors/hires_dial.dtsi>
+#endif
 
 &mt {
     flavor = "balanced";
@@ -65,7 +67,11 @@
 &none  &mt LEFT_CONTROL A  &kp S             &kp D       &kp F         &kp G        &none                 &none                       &kp H        &kp J  &kp K      &kp L         &mt RIGHT_CONTROL MINUS  &none
 &none  &mt LEFT_SHIFT Z    &lt 3 X           &kp C       &kp V         &kp B        &none                 &none                       &kp N        &kp M  &kp COMMA  &lt 3 PERIOD  &mt RIGHT_SHIFT SLASH    &none
 &none  &kp LEFT_WIN        &kp LEFT_CONTROL  &kp ESCAPE  &kp LEFT_ALT  &lt 4 SPACE  &lt_to_layer_0 2 TAB  &lt_to_layer_0 5 BACKSPACE  &lt 3 ENTER  &none  &none      &none         &kp RIGHT_ALT            &none
+#if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
+&msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
+#elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
 &mkp MCLK
+#endif
             >;
         };
 
@@ -76,7 +82,11 @@
 &none  &mt LEFT_CONTROL A  &to_layer_0 S  &mkp MB2       &mkp MB1       &to_layer_0 G  &none   &none   &to_layer_0 H  &mkp MB1       &mkp MB2           &to_layer_0 L  &mt RIGHT_CONTROL MINUS  &none
 &none  &mt LEFT_SHIFT Z    &lt 3 X        &to_layer_0 C  &to_layer_0 V  &to_layer_0 B  &none   &none   &to_layer_0 N  &to_layer_0 M  &to_layer_0 COMMA  &lt 3 PERIOD   &mt RIGHT_SHIFT SLASH    &none
 &none  &kp LEFT_GUI        &trans         &kp ESCAPE     &kp LEFT_ALT   &trans         &trans  &trans  &trans         &none          &none              &none          &trans                   &none
+#if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
+&msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
+#elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
 &mkp MCLK
+#endif
             >;
         };
 
@@ -87,7 +97,11 @@
 &none  &kp LEFT_CONTROL  &none   &mkp MB2  &mkp MB1  &kp LEFT_ALT  &none   &none    &kp PAGE_UP    &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &none   &none
 &none  &kp LEFT_SHIFT    &none   &none     &none     &none         &none   &none    &kp PAGE_DOWN  &kp HOME        &kp END         &none            &none   &none
 &none  &trans            &trans  &trans    &trans    &trans        &trans  &kp DEL  &trans         &none           &none           &none            &trans  &none
+#if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
+&msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
+#elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
 &mkp MCLK
+#endif
             >;
         };
 
@@ -109,7 +123,11 @@
 &none  &mt LEFT_CONTROL KP_PLUS  &kp KP_MINUS  &kp KP_ASTERISK  &kp KP_SLASH  &kp EQUAL     &none      &none          &kp RIGHT_ALT  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp RIGHT_CONTROL       &none
 &none  &kp LEFT_SHIFT            &kp LEFT_ALT  &none            &kp COLON     &kp TILDE     &none      &none          &kp NUMBER_0   &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &mt RIGHT_SHIFT PERIOD  &none
 &none  &trans                    &trans        &trans           &trans        &trans        &trans     &kp BACKSPACE  &kp ENTER      &none         &none         &none         &trans                  &none
+#if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
+&msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
+#elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
 &mkp MCLK
+#endif
             >;
         };
 
@@ -120,7 +138,11 @@
 &none  &kp LEFT_CONTROL  &none   &kp MINUS  &kp EQUAL   &kp GRAVE    &none   &none   &kp BACKSLASH  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp SEMICOLON         &mt RIGHT_CONTROL SINGLE_QUOTE  &none
 &none  &kp LEFT_SHIFT    &none   &none      &none       &none        &none   &none   &none          &none             &kp COMMA          &kp PERIOD            &mt RIGHT_SHIFT SLASH           &none
 &none  &trans            &trans  &trans     &trans      &kp SPACE    &trans  &trans  &trans         &none             &none              &none                 &trans                          &none
+#if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
+&msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
+#elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
 &mkp MCLK
+#endif
             >;
         };
 
@@ -131,7 +153,11 @@
 &none  &trans        &trans        &trans        &trans        &trans        &none   &none   &trans          &trans        &trans        &trans        &bt BT_CLR      &none
 &none  &trans        &trans        &trans        &trans        &trans        &none   &none   &studio_unlock  &trans        &trans        &trans        &bt BT_CLR_ALL  &none
 &none  &trans        &trans        &trans        &trans        &trans        &trans  &trans  &trans          &none         &none         &none         &trans          &none
+#if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
+&msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
+#elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
 &mkp MCLK
+#endif
             >;
         };
 
@@ -142,7 +168,11 @@
 &none  &kp LEFT_CONTROL  &kp LG(LEFT_ARROW)      &kp LG(DOWN_ARROW)  &kp LG(RIGHT_ARROW)      &trans          &none   &none       &kp PAGE_UP    &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans  &none
 &none  &kp LEFT_SHIFT    &trans                  &trans              &trans                   &kp LC(LG(F4))  &none   &none       &kp PAGE_DOWN  &kp HOME        &kp END         &trans           &trans  &none
 &none  &trans            &trans                  &trans              &trans                   &trans          &trans  &kp DELETE  &trans         &none           &none           &none            &trans  &none
+#if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
+&msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
+#elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
 &mkp MCLK
+#endif
             >;
         };
     };
@@ -157,6 +187,7 @@
     };
 };
 
+#if defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
 &{/keymap/default_layer} {
     sensor-bindings = <&hires_dial_scroll 1 1>;
 };
@@ -181,4 +212,5 @@
 &{/keymap/SCROLL} {
     sensor-bindings = <&hires_dial_scroll 1 1>;
 };
+#endif
 
