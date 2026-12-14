@@ -160,3 +160,25 @@
 &{/keymap/default_layer} {
     sensor-bindings = <&hires_dial_scroll 1 1>;
 };
+&{/keymap/MOUSE} {
+    sensor-bindings = <&hires_dial_scroll 1 1>;
+};
+&{/keymap/CURSOR} {
+    sensor-bindings = <&hires_dial_scroll 1 1>;
+};
+&{/keymap/FUNCTION} {
+    sensor-bindings = <&hires_dial_scroll 1 1>;
+};
+&{/keymap/NUMBER} {
+    sensor-bindings = <&hires_dial_scroll 1 1>;
+};
+&{/keymap/MARK} {
+    sensor-bindings = <&hires_dial_scroll 1 1>;
+};
+&{/keymap/WIRELESS} {
+    sensor-bindings = <&hires_dial_scroll 1 1>;
+};
+&{/keymap/SCROLL} {
+    sensor-bindings = <&hires_dial_scroll 1 1>;
+};
+
